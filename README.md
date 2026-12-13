@@ -182,7 +182,7 @@ The public `/health/ready` endpoint checks database availability. API responses 
 A demonstration of TravelAI and its AI-powered travel planning features.
 <img width="1672" height="941" alt="TravelAI_ AI" src="https://github.com/user-attachments/assets/ab1190b1-b04f-49bf-9053-8df13f7a8705" />
 
-[![TravelAI Project Demo](./travelai-thumbnail.png)](https://youtu.be/xNxvnuAu2Fs)
+(./travelai-thumbnail.png)](https://youtu.be/xNxvnuAu2Fs)
 
 Click on the image to watch the full demonstration.
 
