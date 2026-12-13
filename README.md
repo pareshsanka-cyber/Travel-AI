@@ -176,3 +176,12 @@ python phase2_1_reroute_tests.py
 The security/consistency suite uses isolated in-memory storage and mocks providers. Live graph, conversational, and flight audit scripts may call external services and require working provider credentials, MongoDB, and Ollama. Offline checks do not establish live provider availability.
 
 The public `/health/ready` endpoint checks database availability. API responses include a request ID for diagnosing failures, and internal server errors are not returned to the browser.
+
+## Project Demo
+
+A demonstration of TravelAI and its AI-powered travel planning features.
+
+[![TravelAI Project Demo](./travelai-thumbnail.png)](https://youtu.be/xNxvnuAu2Fs)
+
+Click on the image to watch the full demonstration.
+
